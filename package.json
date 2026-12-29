@@ -1,0 +1,16 @@
+{
+  "name": "lastgoodtake",
+  "version": "0.1.0",
+  "description": "It looked better three prompts ago. Go back.",
+  "type": "module",
+  "bin": { "lastgoodtake": "bin/lastgoodtake.js" },
+  "engines": { "node": ">=22" },
+  "files": ["bin", "src", "ui", "demo", "skills", "README.md", "LICENSE"],
+  "keywords": ["claude-code", "codex", "coding-agents", "ai-coding", "undo", "screenshots", "dev-server", "frontend", "cli"],
+  "homepage": "https://romiluz13.github.io/lastgoodtake/",
+  "repository": { "type": "git", "url": "git+https://github.com/romiluz13/lastgoodtake.git" },
+  "bugs": "https://github.com/romiluz13/lastgoodtake/issues",
+  "scripts": { "test": "node --test --test-concurrency=2 test/*.test.js" },
+  "license": "MIT",
+  "author": "Rom Iluz"
+}

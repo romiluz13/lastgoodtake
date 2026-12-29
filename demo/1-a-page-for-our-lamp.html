@@ -1,0 +1,32 @@
+<!doctype html><meta charset="utf-8"><title>Dimble</title><style>
+*{box-sizing:border-box;margin:0}body{width:1200px;height:800px;overflow:hidden;position:relative;font-family:"Avenir Next",Avenir,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+.lamp{position:absolute;overflow:visible}nav{position:absolute;display:flex;align-items:center}h1,p,button,.logo{position:absolute}button{border:0;font:inherit}
+.burst{position:absolute;width:190px;height:190px;display:grid;place-items:center}.burst svg{position:absolute;inset:0;width:100%}.burst b{position:relative;text-align:center;line-height:.95}
+
+body{background:radial-gradient(760px 640px at 905px 330px,#5E7F5F 0,#2F5A4C 42%,#1D3F38 78%,#18362F);color:#F4EBD3}
+.table{position:absolute;left:0;right:0;bottom:0;height:112px;background:linear-gradient(#7A4E30,#55341F);box-shadow:inset 0 5px 0 #A1704A}
+.logo{left:72px;top:54px;font-size:34px;font-weight:600;letter-spacing:-.02em}
+nav{right:72px;top:62px;gap:38px;font-size:21px;font-weight:500;opacity:.82}
+h1{left:68px;top:176px;width:640px;font-size:104px;line-height:.98;font-weight:500;letter-spacing:-.045em}
+p{left:74px;top:520px;font-size:27px;line-height:1.4;width:440px;opacity:.86}
+button{left:72px;top:624px;height:0;opacity:0}body{margin:0 auto}.table{margin:0 -50vw;box-shadow:inset 0 5px 0 #A1704A,0 50vh 0 50vh #55341F}
+</style>
+<div class="table"></div>
+<svg viewBox="0 0 300 90" style="position:absolute;left:640px;top:626px;width:250px"><g><rect x="14" y="44" width="250" height="26" rx="4" fill="#C8553D"/><rect x="22" y="49" width="242" height="16" fill="#F1E3C6"/><rect x="30" y="16" width="226" height="28" rx="4" fill="#E0B354"/><rect x="38" y="22" width="218" height="16" fill="#F6EBD2"/></g></svg>
+
+<svg viewBox="0 0 400 520" class="lamp" style="left:752px;top:206px;width:390px" aria-hidden="true">
+  <defs>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFDf9B" stop-opacity="0.9"/><stop offset=".45" stop-color="#FFDf9B" stop-opacity="0.25200000000000006"/><stop offset="1" stop-color="#FFDf9B" stop-opacity="0"/></radialGradient>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D99A45"/><stop offset=".55" stop-color="#F3C97B"/><stop offset="1" stop-color="#FFF3D2"/></linearGradient>
+    <linearGradient id="metal" x1="0" x2="1"><stop offset="0" stop-color="#C9A66B"/><stop offset=".35" stop-color="#FFF" stop-opacity=".75"/><stop offset=".6" stop-color="#C9A66B"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
+  </defs>
+  <ellipse cx="200" cy="230" rx="330" ry="330" fill="url(#glow)"/>
+  
+  <path d="M190 236h20l4 210h-28z" fill="#C9A66B"/><path d="M190 236h20l4 210h-28z" fill="url(#metal)" opacity=".6"/>
+  <path d="M112 470c0-24 40-34 88-34s88 10 88 34v14H112z" fill="#C9A66B"/><path d="M112 470c0-24 40-34 88-34s88 10 88 34v14H112z" fill="url(#metal)" opacity=".45"/>
+  <path d="M200 66c92 0 150 66 158 164 1 10-6 16-16 16H58c-10 0-17-6-16-16C50 132 108 66 200 66z" fill="url(#shade)"/>
+  <ellipse cx="200" cy="244" rx="150" ry="9" fill="#FFF8E4"/>
+  
+</svg>
+<div class="logo">Dimble</div><nav><span>The lamp</span><span>Colours</span><span>Care</span></nav>
+<h1>A small lamp<br>for reading<br>in bed.</h1><p>Bright enough for one more chapter. Dim enough to sleep through the next.</p>

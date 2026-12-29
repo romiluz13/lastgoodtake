@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Good Take: it looked better three prompts ago</title>
+<meta name="description" content="Last Good Take photographs your app at every prompt, so you can go back to the version you liked.">
+<meta name="theme-color" content="#E6EFF2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://romiluz13.github.io/lastgoodtake/">
+<meta property="og:title" content="It looked better three prompts ago. Go back.">
+<meta property="og:description" content="Last Good Take photographs your app at every prompt, so you can go back to the version you liked.">
+<meta property="og:image" content="https://romiluz13.github.io/lastgoodtake/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A strip of film on a lit table. Each frame shows the same lamp page, worse than the one before. The good one is circled in red pencil.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.live = ''</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top" aria-label="Last Good Take, top of the page">{{logo}}</a>
+  <a class="quiet" href="#start">How to start</a>
+</header>
+
+<main id="top">
+  <section class="hero" aria-label="Try it">
+    <div id="stage"><figure id="gate" class="film"><img src="take-4.webp" width="1200" height="800" alt="{{alt4}}">{{ring}}</figure></div>
+    <div class="say">
+      <h1>It looked better <span id="count">three prompts ago.</span></h1>
+      <p>Last Good Take photographs your app at every prompt, so you can go back to the version you liked.</p>
+    </div>
+    <div class="act">
+      <p id="prompt"><span class="hidden">The last prompt was: </span><q>{{prompt4}}</q></p>
+      <div class="buttons">
+        <button id="go-back" class="main">Go back</button>
+        <button id="next-prompt">Send <q>{{prompt5}}</q></button>
+        <a id="get" class="main" href="#start" hidden>How to start</a>
+      </div>
+    </div>
+    <ol id="takes" aria-label="The roll, one frame per prompt">
+{{takes}}
+    </ol>
+    <p id="status" class="hidden" role="status"></p>
+  </section>
+
+  <section class="story">
+    <h2>One picture per prompt</h2>
+    <ol class="roll">
+      <li><div class="film"><img src="take-1.webp" width="1200" height="800" loading="lazy" alt=""></div><h3>Start it with your dev server</h3><p>Put <code>lastgoodtake</code> in front of the command you already use. It opens your page in a Chrome of its own and starts taking pictures.</p></li>
+      <li><div class="film"><img src="take-6.webp" width="1200" height="800" loading="lazy" alt=""></div><h3>Prompt as usual</h3><p>Each prompt that changes your files adds a card to the contact sheet: the page as it looked, with your words under it.</p></li>
+      <li><div class="film"><img src="take-1.webp" width="1200" height="800" loading="lazy" alt="">{{ring}}</div><h3>Go back by looking</h3><p>Pick the picture you liked. Compare it with now, see which files will change, and press “Go back to this one”. Or ask your agent, once it has the skill that comes with Last Good Take.</p></li>
+    </ol>
+  </section>
+
+  <section class="part">
+    <h2>Safe to press</h2>
+    <ul class="facts">
+      <li><h3>You can change your mind</h3><p>Where you are now is saved as a frame first, so you can go back to it the same way.</p></li>
+      <li><h3>Going back deletes nothing</h3><p>Files that are replaced, or that did not exist yet in that frame, move to a recovery folder.</p></li>
+      <li><h3>It asks you to stop your agent first</h3><p>Until files have been quiet for five seconds, you cannot go back. If one changes while it is being moved, Last Good Take puts everything as it was, or lists where it kept the newer one.</p></li>
+      <li><h3>Your Git stays yours</h3><p>Last Good Take keeps its own store. It reads your repository and never writes to it.</p></li>
+    </ul>
+  </section>
+
+  <section class="wide">
+    <h2>Before you start</h2>
+    <dl class="needs">
+      <div><dt>Works with web pages</dt><dd>Whatever your dev server shows in a browser. Native apps and pages behind a sign-in are not covered.</dd></div>
+      <div><dt>Needs Chrome, Node 22 and Git</dt><dd>Chromium and a newer Node are fine. Without Chrome your files are still saved, only without pictures. Tested on a Mac only; on Windows it finds no Chrome.</dd></div>
+      <div><dt>Remembers from the moment you start it</dt><dd>It cannot bring back yesterday, or a database. Start it before you need it.</dd></div>
+      <div><dt>Reads prompts from Claude Code and Codex</dt><dd>The words come from the logs they keep on your computer. With any other agent the cards show the time instead, and changes less than a minute apart share a card.</dd></div>
+      <div><dt>Leaves out .env files and keys</dt><dd>Also .db and .sqlite files, files over 20 MB, node_modules and what Git ignores. A password written inside your code is saved with that code, and one shown on the page is in its picture.</dd></div>
+      <div><dt>Stays on your computer</dt><dd>Last Good Take sends your code, prompts and pictures nowhere. Your page still loads whatever it normally loads.</dd></div>
+    </dl>
+  </section>
+
+  <section class="part" id="start" tabindex="-1">
+    <h2>How to start</h2>
+    <div class="ways">
+      <div>
+        <h3>Try the demo first</h3>
+        <p>It needs no project and no agent. It is scripted: a script makes a lamp page worse, and you go back to the good one.</p>
+        <div class="command"><code id="demo">npx lastgoodtake demo</code><button class="copy" data-copy="demo" hidden>Copy</button></div>
+      </div>
+      <div>
+        <h3>Install it once</h3>
+        <p>This gives you the command in every terminal. The code is <a href="https://github.com/romiluz13/lastgoodtake">on GitHub</a>.</p>
+        <div class="command"><code id="install">npm install -g lastgoodtake</code><button class="copy" data-copy="install" hidden>Copy</button></div>
+      </div>
+      <div>
+        <h3>Then use it on your project</h3>
+        <p>Run it in your project’s folder, with your own dev command. The contact sheet opens in your browser.</p>
+        <div class="command"><code id="run">lastgoodtake npm run dev</code><button class="copy" data-copy="run" hidden>Copy</button></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Last Good Take has the MIT licence. Dimble is not a real lamp.</p>
+  <p>This page uses <a href="THREE-LICENSE">three.js</a> and the typeface <a href="ARCHIVO-LICENSE">Archivo</a>.</p>
+</footer>
+</body>
+</html>
