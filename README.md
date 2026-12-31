@@ -61,6 +61,12 @@ mkdir -p ~/.claude/skills/lastgoodtake
 curl -fsSL https://raw.githubusercontent.com/romiluz13/lastgoodtake/main/skills/lastgoodtake/SKILL.md -o ~/.claude/skills/lastgoodtake/SKILL.md
 ```
 
+Or add it with the [skills CLI](https://skills.sh), which also knows other coding agents:
+
+```sh
+npx skills add romiluz13/lastgoodtake --skill lastgoodtake
+```
+
 Two commands let it look first, and change nothing:
 
 ```sh
